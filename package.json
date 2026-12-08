@@ -44,12 +44,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/justrakibhassan/envspect.git"
+    "url": "git+https://github.com/rakibhassanme/envspect.git"
   },
   "bugs": {
-    "url": "https://github.com/justrakibhassan/envspect/issues"
+    "url": "https://github.com/rakibhassanme/envspect/issues"
   },
-  "homepage": "https://github.com/justrakibhassan/envspect#readme",
+  "homepage": "https://github.com/rakibhassanme/envspect#readme",
   "devDependencies": {
     "@types/node": "^22.0.0",
     "tsup": "^8.0.0",
